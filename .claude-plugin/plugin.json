@@ -1,0 +1,12 @@
+{
+  "name": "sinbo-laser-cutting",
+  "description": "Sinbo Precision laser cutting DFM skill: 10-point quick screen, LC-01..LC-12 rule book, material/speed/gas tables, zero-dependency calculator (hole, slot, speed, gas).",
+  "version": "1.0.0",
+  "author": {
+    "name": "Dongguan SINBO Precision Mechanical Co.,Ltd.",
+    "url": "https://sinbo-machining.com"
+  },
+  "homepage": "https://github.com/anohesinbocnc-create/sinbo-laser-cutting-skill",
+  "license": "MIT",
+  "keywords": ["laser-cutting", "fiber-laser", "sheet-metal", "kerf", "dfm", "manufacturing"]
+}
